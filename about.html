@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Profil, Visi, Misi, dan Identitas Yayasan Pondok Pesantren Rubath Nurul Musthofa.">
+<meta name="theme-color" content="#142344">
+<title>Tentang Kami | Pondok Pesantren Rubath Nurul Musthofa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#142344; --navy2:#1b315b; --gold:#f6f3ea; --gold2:#edc875;
+  --paper:#f8f8f6; --ink:#17233f; --muted:#556075; --white:#fff;
+  --line:rgba(20,35,68,.12); --shadow:0 18px 50px rgba(20,35,68,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:Inter,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,calc(100% - 48px));margin:auto}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);box-shadow:0 4px 22px rgba(20,35,68,.08);transition:transform 0.3s ease}
+.header-inner{min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:13px 0}
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--navy);font-weight:800;letter-spacing:.04em}
+.brand-emblems{display:flex;align-items:center;gap:10px}
+.brand-emblem{width:52px;height:52px;border:0;border-radius:50%;display:grid;place-items:center;position:relative;overflow:hidden;animation:none;box-shadow:none;transition:transform 0.3s ease;background:var(--navy);flex-shrink:0}
+.brand:hover .brand-emblem{transform:scale(1.07)}
+.brand-img-custom{width:100%;height:100%;object-fit:cover;border-radius:50%;position:absolute;inset:0;z-index:1}
+.brand-emblem:after{content:none}
+.brand-emblem:before{content:"";position:absolute;top:-50%;left:-60%;width:50%;height:200%;background:linear-gradient(to right,rgba(255,255,255,0) 0%,rgba(255,255,255,0.75) 50%,rgba(255,255,255,0) 100%);transform:rotate(25deg);animation:shimmerSweep 4s infinite ease-in-out;pointer-events:none;z-index:2}
+@keyframes goldGlow{
+  0%,100%{box-shadow:0 0 8px rgba(237,200,117,0.35),inset 0 0 6px rgba(255,255,255,0.25)}
+  50%{box-shadow:0 0 20px rgba(237,200,117,0.75),0 0 32px rgba(237,200,117,0.35),inset 0 0 10px rgba(255,255,255,0.5)}
+}
+@keyframes shimmerSweep{
+  0%,55%{left:-75%}
+  100%{left:140%}
+}
+.brand-name{font-size:12px;letter-spacing:.08em;text-align:center}
+.navbar{display:flex;align-items:center;justify-content:center;gap:34px}
+.navbar a{font-size:13px;font-weight:600;color:var(--navy);padding:7px 0;position:relative}
+.navbar a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold2);transition:width .3s}
+.navbar a:hover:after,.navbar a.active:after{width:100%}
+.menu-toggle{display:none;border:0;background:var(--navy);color:white;border-radius:9px;width:43px;height:43px;font-size:23px;cursor:pointer}
+
+.section{padding:84px 0}
+.section-soft{background:#f1f2ee}
+.section-head{text-align:center;max-width:740px;margin:0 auto 44px}
+.kicker{font-size:11px;letter-spacing:.2em;color:#b2832e;font-weight:800;text-transform:uppercase;margin-bottom:9px}
+.section h2,.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;color:var(--navy);letter-spacing:-.03em}
+.section-head p{color:var(--muted);margin-top:12px}
+
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.intro-copy p{color:var(--muted);margin:16px 0}
+.intro-photo{height:420px;width:100%;object-fit:cover;border-radius:10px;box-shadow:var(--shadow)}
+
+.feature-strip{background:var(--navy);color:white;padding:30px 0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.feature-grid strong{display:block;color:var(--gold2);font-size:15px;margin-bottom:4px}
+.feature-grid span{font-size:12px;color:rgba(255,255,255,.82)}
+
+.vm-stack{display:flex;flex-direction:column;gap:28px}
+.visi-banner{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:var(--white);border-radius:14px;padding:46px 40px;text-align:center;border:1px solid rgba(237,200,117,.35);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.visi-banner::before{content:"\201C";position:absolute;top:-28px;left:24px;font-family:Georgia,serif;font-size:160px;line-height:1;color:rgba(237,200,117,.12);pointer-events:none}
+.pill{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.pill-gold{background:rgba(237,200,117,.16);color:var(--gold2);border:1px solid rgba(237,200,117,.35)}
+.pill-soft{background:#f8efd9;color:#87611e}
+.visi-quote{position:relative;z-index:1;max-width:860px;margin:0 auto;font-size:clamp(18px,2.2vw,24px);line-height:1.58;font-weight:500}
+
+.misi-box{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:36px;box-shadow:0 10px 30px rgba(20,35,68,.05)}
+.misi-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.misi-header h3{font-size:22px;color:var(--navy);letter-spacing:-.02em}
+.misi-header span{font-size:13px;color:var(--muted)}
+.misi-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.misi-item{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:20px 22px;display:flex;align-items:flex-start;gap:16px}
+.misi-num{flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--gold2);font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.misi-item h4{font-size:15.5px;color:var(--navy);margin-bottom:5px}
+.misi-item p{font-size:14px;color:var(--muted);line-height:1.65}
+
+.tujuan-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.tujuan-card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:22px}
+.tujuan-card strong{display:block;color:var(--navy);font-size:15px;margin-bottom:6px}
+.tujuan-card p{font-size:13.5px;color:var(--muted);line-height:1.6}
+
+.org-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.org-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px 30px;box-shadow:0 10px 30px rgba(20,35,68,.05)}
+.org-card h3{font-size:18px;color:var(--navy);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.org-list{display:grid;gap:12px}
+.org-row{display:grid;grid-template-columns:150px 1fr;gap:12px;font-size:14px;line-height:1.55}
+.org-label{color:var(--muted);font-weight:600}
+.org-val{color:var(--ink);word-break:break-word}
+.org-bank{grid-column:1 / -1;background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:var(--white);border-radius:14px;padding:28px 32px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;border:1px solid rgba(237,200,117,.35)}
+.org-bank small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin-bottom:4px}
+.org-bank strong{font-size:clamp(20px,3vw,26px);letter-spacing:.04em}
+.org-bank span{font-size:13.5px;color:rgba(255,255,255,.85)}
+
+.page-banner{background:var(--white);color:var(--navy);text-align:center;padding:18px;font-weight:800;letter-spacing:.13em;border-bottom:1px solid var(--line)}
+.page-hero{height:280px;position:relative;overflow:hidden;background:var(--navy)}
+.page-hero img{width:100%;height:100%;object-fit:cover}
+.page-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,35,68,.35),rgba(20,35,68,.12))}
+
+.footer{background:var(--navy);color:white;padding:48px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:30px;padding-bottom:35px}
+.footer h4{color:var(--gold2);font-size:14px;margin-bottom:13px}
+.footer p,.footer a{font-size:12px;color:rgba(255,255,255,.8)}
+.footer a{display:block;margin:8px 0}
+.footer a:hover{color:var(--gold2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding:15px 0;text-align:center;font-size:11px;color:rgba(255,255,255,.7)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:960px){
+  .tujuan-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  .container{width:min(100% - 34px,600px)}
+  .header-inner{min-height:76px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+  .brand{flex-direction:row;align-items:center;gap:9px;flex:1;min-width:0}
+  .brand-emblems{gap:5px;flex-shrink:0}
+  .brand-emblem{width:36px;height:36px}
+  .brand-name{font-size:10px;line-height:1.25;letter-spacing:.04em;text-align:left;max-width:none;flex:1}
+  .menu-toggle{display:block;width:40px;height:40px;flex-shrink:0}
+  .navbar{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:12px 24px 22px;box-shadow:0 15px 20px rgba(20,35,68,.1);flex-direction:column;align-items:stretch;gap:0}
+  .navbar.open{display:flex;animation:menuIn .25s ease}
+  .navbar a{padding:13px 0;border-bottom:1px solid var(--line)}
+  .section{padding:62px 0}
+  .intro-grid{grid-template-columns:1fr;gap:28px}
+  .intro-photo{height:290px}
+  .feature-grid{grid-template-columns:1fr;gap:20px}
+  .visi-banner{padding:34px 22px}
+  .misi-box{padding:24px 20px}
+  .misi-item{padding:16px;gap:12px}
+  .tujuan-grid{grid-template-columns:1fr}
+  .org-grid{grid-template-columns:1fr}
+  .org-row{grid-template-columns:1fr;gap:2px}
+  .org-card{padding:22px 20px}
+  .org-bank{padding:22px 20px}
+  .page-hero{height:190px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:25px}
+}
+@keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="site-header">
+ <div class="container header-inner">
+  <a class="brand" href="index.html" aria-label="Rubath Nurul Musthofa - Beranda">
+   <div class="brand-emblems">
+    <div class="brand-emblem"><img src="assets/logomts.webp" alt="Logo Rubath Nurul Musthofa" class="brand-img-custom"></div>
+    <div class="brand-emblem"><img src="assets/logoma.webp" alt="Logo Kedua Rubath Nurul Musthofa" class="brand-img-custom"></div>
+   </div>
+   <span class="brand-name">PONDOK PESANTREN<br>RUBATH NURUL MUSTHOFA</span>
+  </a>
+  <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <nav class="navbar" aria-label="Navigasi utama">
+   <a href="index.html">Beranda</a>
+   <a href="about.html" class="active">Tentang Kami</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="location.html">Location</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="page-hero"><img src="assets/depangedungabout.webp" alt="Suasana kebersamaan dan pembelajaran"></section>
+<div class="page-banner">TENTANG KAMI</div>
+
+<section class="section">
+ <div class="container">
+  <div class="kicker reveal">Profil Pesantren</div>
+  <div class="intro-grid">
+   <div class="intro-copy reveal">
+    <h2>Tentang Pondok Pesantren Rubath Nurul Musthofa IBS</h2>
+    <p>Pondok Pesantren Rubath Nurul Musthofa merupakan lembaga pendidikan Islam yang memadukan pendidikan formal dengan pendidikan diniyah dan pembinaan kehidupan santri.</p>
+    <p>Berlokasi di Cilodong, Depok, Jawa Barat, Rubath menjadi lingkungan pendidikan bagi santri untuk menuntut ilmu, memperkuat pemahaman keislaman, membangun adab, dan mengembangkan potensi diri.</p>
+    <p>Program pendidikan ditujukan untuk jenjang MTs dan MA, dengan pembinaan pesantren yang mendampingi proses belajar santri dalam keseharian.</p>
+   </div>
+   <img class="intro-photo reveal" src="assets/dalamgedung.webp" alt="Kegiatan belajar dan kebersamaan">
+  </div>
+ </div>
+</section>
+
+<section class="feature-strip">
+ <div class="container feature-grid">
+  <div><strong>Berilmu</strong><span>Mengembangkan wawasan dan kecakapan belajar</span></div>
+  <div><strong>Berakhlak</strong><span>Membiasakan adab dan perilaku terpuji</span></div>
+  <div><strong>Mandiri</strong><span>Melatih tanggung jawab dan kedisiplinan</span></div>
+ </div>
+</section>
+
+<section class="section section-soft" id="visi-misi">
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Visi, Misi, &amp; Tujuan Madrasah</div>
+   <h2>Pendidikan yang Menyeluruh</h2>
+   <p>Arah gerak pesantren dan madrasah disusun agar santri kuat dalam akidah, matang dalam adab, dan siap menghadapi tantangan zaman.</p>
+  </div>
+
+  <div class="vm-stack">
+   <article class="visi-banner reveal">
+    <span class="pill pill-gold">Visi Madrasah</span>
+    <p class="visi-quote">
+     Terwujudnya Generasi Muslim yang Berakhlakul Karimah, Unggul dalam Ilmu Pengetahuan dan Teknologi, Mendalam dalam Pemahaman Keislaman Berbasis Pesantren, serta Moderat dan Berwawasan Kebangsaan.
+    </p>
+   </article>
+
+   <article class="misi-box reveal">
+    <div class="misi-header">
+     <div>
+      <span class="pill pill-soft">Misi Madrasah</span>
+      <h3>Lima Langkah Strategis</h3>
+     </div>
+     <span>Arah pembinaan akademik, diniyah, dan karakter santri</span>
+    </div>
+    <div class="misi-grid">
+     <div class="misi-item">
+      <div class="misi-num">1</div>
+      <div>
+       <h4>Deep Learning &amp; Literasi</h4>
+       <p>Menyelenggarakan pembelajaran intrakurikuler dan kokurikuler berbasis Pembelajaran Mendalam (Deep Learning) untuk menumbuhkan daya nalar kritis, kreativitas, literasi, dan numerasi peserta didik.</p>
+      </div>
+     </div>
+     <div class="misi-item">
+      <div class="misi-num">2</div>
+      <div>
+       <h4>Penguatan Keislaman &amp; Tradisi Pesantren</h4>
+       <p>Mengintegrasikan kurikulum nasional madrasah dengan tradisi kepesantrenan melalui pembiasaan tahfidzul Qur'an, kajian kitab kuning (turats), dan amaliyah ibadah harian.</p>
+      </div>
+     </div>
+     <div class="misi-item">
+      <div class="misi-num">3</div>
+      <div>
+       <h4>Pembentukan Adab &amp; Akhlakul Karimah Berbasis Cinta</h4>
+       <p>Menerapkan prinsip Kurikulum Berbasis Cinta (KBC) untuk menciptakan lingkungan belajar yang ramah anak, penuh kasih sayang, anti-perundungan, dan menjunjung tinggi adab terhadap guru serta sesama.</p>
+      </div>
+     </div>
+     <div class="misi-item">
+      <div class="misi-num">4</div>
+      <div>
+       <h4>Penguatan Moderasi Beragama &amp; Wawasan Kebangsaan</h4>
+       <p>Menanamkan nilai-nilai moderasi beragama (tawasuth, tawazun, i'tidal, tasamuh) dan komitmen kebangsaan dalam bingkai NKRI.</p>
+      </div>
+     </div>
+     <div class="misi-item">
+      <div class="misi-num">5</div>
+      <div>
+       <h4>Pengembangan Potensi, Bakat &amp; Kecakapan Hidup</h4>
+       <p>Mengembangkan potensi minat, bakat, dan kecakapan hidup (life skills) peserta didik melalui kegiatan ekstrakurikuler yang terstruktur.</p>
+      </div>
+     </div>
+    </div>
+   </article>
+
+   <div class="tujuan-grid reveal">
+    <div class="tujuan-card">
+     <strong>Adab &amp; Akhlak</strong>
+     <p>Membiasakan penghormatan kepada guru, orang tua, dan sesama santri.</p>
+    </div>
+    <div class="tujuan-card">
+     <strong>Kedisiplinan</strong>
+     <p>Menjaga ritme ibadah, waktu belajar, dan aturan asrama secara konsisten.</p>
+    </div>
+    <div class="tujuan-card">
+     <strong>Kemandirian</strong>
+     <p>Melatih tanggung jawab pribadi dalam mengelola kebutuhan harian.</p>
+    </div>
+    <div class="tujuan-card">
+     <strong>Kepedulian Sosial</strong>
+     <p>Menumbuhkan empati, gotong royong, dan semangat mengabdi.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="legalitas">
+ <div class="container">
+  <div class="section-head reveal">
+   <div class="kicker">Legalitas &amp; Penyelenggara</div>
+   <h2>Identitas Yayasan</h2>
+   <p>Data organisasi penyelenggara Pondok Pesantren Rubath Nurul Musthofa.</p>
+  </div>
+
+  <div class="org-grid reveal">
+   <div class="org-card">
+    <h3>Profil &amp; Alamat</h3>
+    <div class="org-list">
+     <div class="org-row"><span class="org-label">Nama Organisasi</span><span class="org-val">Yayasan Rubath Nurul Musthofa</span></div>
+     <div class="org-row"><span class="org-label">Alamat</span><span class="org-val">Jl. Raya Jatimulya Rt. 002 Rw. 001</span></div>
+     <div class="org-row"><span class="org-label">Kelurahan / Kec.</span><span class="org-val">Jatimulya, Cilodong</span></div>
+     <div class="org-row"><span class="org-label">Kota / Provinsi</span><span class="org-val">Kota Depok, Jawa Barat 16413</span></div>
+     <div class="org-row"><span class="org-label">Telepon</span><span class="org-val">081252227470</span></div>
+     <div class="org-row"><span class="org-label">Email</span><span class="org-val">marubathnurulmusthofa@gmail.com</span></div>
+    </div>
+   </div>
+
+   <div class="org-card">
+    <h3>Administrasi &amp; Legalitas</h3>
+    <div class="org-list">
+     <div class="org-row"><span class="org-label">NPWP</span><span class="org-val">60.756.177.9-412.000</span></div>
+     <div class="org-row"><span class="org-label">No. SK Kemenkumham RI</span><span class="org-val">8</span></div>
+     <div class="org-row"><span class="org-label">Tanggal SK Lembaga</span><span class="org-val">10 Juli 2026</span></div>
+    </div>
+   </div>
+
+   <div class="org-bank">
+    <div>
+     <small>Rekening Resmi Yayasan</small>
+     <strong>7295343936</strong>
+    </div>
+    <div>
+     <span>Bank Syariah Indonesia (BSI)</span><br>
+     <span>a.n. <strong>Yayasan Rubath Nurul Musthofa</strong></span>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="container footer-grid">
+  <div><h4>Rubath Nurul Musthofa Islamic Boarding School</h4><p>Lembaga pendidikan pesantren yang memadukan pendidikan formal dan pembinaan diniyah untuk membentuk generasi berilmu dan berakhlak.</p></div>
+  <div><h4>Halaman</h4><a href="index.html">Beranda</a><a href="about.html">Tentang Kami</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a></div>
+  <div><h4>Jenjang Pendidikan</h4><a href="index.html#mts">MTs</a><a href="index.html#ma">MA</a><a href="index.html#program">Program Pesantren</a></div>
+  <div><h4>Informasi</h4><a href="location.html">Alamat &amp; Kontak</a><a href="index.html#pendaftaran">Pendaftaran Santri</a></div>
+ </div>
+ <div class="footer-bottom">© 2026 Pondok Pesantren Rubath Nurul Musthofa. Seluruh hak cipta dilindungi.</div>
+</footer>
+
+<script>
+const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('.navbar');
+if(toggle&&nav){
+ toggle.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.setAttribute('aria-label',open?'Tutup menu':'Buka menu');
+  toggle.textContent=open?'✕':'☰';
+ });
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');
+  toggle.textContent='☰';
+ }));
+}
+
+let lastScrollTop=0;
+const header=document.querySelector('.site-header');
+window.addEventListener('scroll',()=>{
+ const scrollTop=window.pageYOffset||document.documentElement.scrollTop;
+ if(scrollTop>lastScrollTop&&scrollTop>120){header.style.transform='translateY(-100%)'}
+ else{header.style.transform='translateY(0)'}
+ lastScrollTop=scrollTop<=0?0:scrollTop;
+},{passive:true});
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}
+ });
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>

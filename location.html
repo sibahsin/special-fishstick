@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alamat dan kontak Pondok Pesantren Rubath Nurul Musthofa di Cilodong, Depok.">
+<meta name="theme-color" content="#142344">
+<title>Location | Pondok Pesantren Rubath Nurul Musthofa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#142344; --navy2:#1b315b; --gold:#f6f3ea; --gold2:#edc875;
+  --paper:#f8f8f6; --ink:#17233f; --muted:#556075; --white:#fff;
+  --line:rgba(20,35,68,.12); --shadow:0 18px 50px rgba(20,35,68,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:Inter,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1160px,calc(100% - 48px));margin:auto}
+
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);box-shadow:0 4px 22px rgba(20,35,68,.08);transition:transform 0.3s ease}
+.header-inner{min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:13px 0}
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--navy);font-weight:800;letter-spacing:.04em}
+.brand-emblems{display:flex;align-items:center;gap:10px}
+.brand-emblem{width:52px;height:52px;border:0;border-radius:50%;display:grid;place-items:center;position:relative;overflow:hidden;animation:none;box-shadow:none;transition:transform 0.3s ease;background:var(--navy);flex-shrink:0}
+.brand:hover .brand-emblem{transform:scale(1.07)}
+.brand-img-custom{width:100%;height:100%;object-fit:cover;border-radius:50%;position:absolute;inset:0;z-index:1}
+.brand-emblem:after{content:none}
+.brand-emblem:before{content:"";position:absolute;top:-50%;left:-60%;width:50%;height:200%;background:linear-gradient(to right,rgba(255,255,255,0) 0%,rgba(255,255,255,0.75) 50%,rgba(255,255,255,0) 100%);transform:rotate(25deg);animation:shimmerSweep 4s infinite ease-in-out;pointer-events:none;z-index:2}
+@keyframes goldGlow{
+  0%,100%{box-shadow:0 0 8px rgba(237,200,117,0.35),inset 0 0 6px rgba(255,255,255,0.25)}
+  50%{box-shadow:0 0 20px rgba(237,200,117,0.75),0 0 32px rgba(237,200,117,0.35),inset 0 0 10px rgba(255,255,255,0.5)}
+}
+@keyframes shimmerSweep{
+  0%,55%{left:-75%}
+  100%{left:140%}
+}
+.brand-name{font-size:12px;letter-spacing:.08em;text-align:center}
+.navbar{display:flex;align-items:center;justify-content:center;gap:34px}
+.navbar a{font-size:13px;font-weight:600;color:var(--navy);padding:7px 0;position:relative}
+.navbar a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold2);transition:width .3s}
+.navbar a:hover:after,.navbar a.active:after{width:100%}
+.menu-toggle{display:none;border:0;background:var(--navy);color:white;border-radius:9px;width:43px;height:43px;font-size:23px;cursor:pointer}
+
+.section{padding:88px 0}
+.kicker{font-size:11px;letter-spacing:.2em;color:#b2832e;font-weight:800;text-transform:uppercase;margin-bottom:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:6px;font-size:13px;font-weight:800;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold2);color:var(--navy)}
+.btn-gold:hover{background:#f5d896}
+.page-banner{background:var(--white);color:var(--navy);text-align:center;padding:24px;font-weight:800;letter-spacing:.13em;border-bottom:1px solid var(--line)}
+
+.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}
+.contact-details{background:var(--navy);color:white;border-radius:10px;padding:32px}
+.contact-details h3{font-size:23px;margin-bottom:18px}
+.contact-item{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.contact-item:last-child{border-bottom:0;padding-bottom:0}
+.contact-item small{display:block;color:var(--gold2);font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.contact-item a,.contact-item span{font-size:14px}
+.map-frame{width:100%;height:390px;border:0;border-radius:10px;box-shadow:var(--shadow);background:#e8ebef}
+.note{font-size:12px;color:var(--muted);margin-top:10px}
+
+.cta{background:var(--navy);color:white;text-align:center;padding:65px 20px}
+.cta h2{font-size:clamp(26px,4vw,38px);margin-bottom:12px}
+.cta p{color:rgba(255,255,255,.85);margin-bottom:23px}
+
+.footer{background:var(--navy);color:white;padding:48px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:30px;padding-bottom:35px}
+.footer h4{color:var(--gold2);font-size:14px;margin-bottom:13px}
+.footer p,.footer a{font-size:12px;color:rgba(255,255,255,.8)}
+.footer a{display:block;margin:8px 0}
+.footer a:hover{color:var(--gold2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding:15px 0;text-align:center;font-size:11px;color:rgba(255,255,255,.7)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:760px){
+  .container{width:min(100% - 34px,600px)}
+  .header-inner{min-height:76px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+  .brand{flex-direction:row;align-items:center;gap:9px;flex:1;min-width:0}
+  .brand-emblems{gap:5px;flex-shrink:0}
+  .brand-emblem{width:36px;height:36px}
+  .brand-name{font-size:10px;line-height:1.25;letter-spacing:.04em;text-align:left;max-width:none;flex:1}
+  .menu-toggle{display:block;width:40px;height:40px;flex-shrink:0}
+  .navbar{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:12px 24px 22px;box-shadow:0 15px 20px rgba(20,35,68,.1);flex-direction:column;align-items:stretch;gap:0}
+  .navbar.open{display:flex;animation:menuIn .25s ease}
+  .navbar a{padding:13px 0;border-bottom:1px solid var(--line)}
+  .section{padding:65px 0}
+  .contact-layout{grid-template-columns:1fr;gap:28px}
+  .map-frame{height:300px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:25px}
+}
+@keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="site-header">
+ <div class="container header-inner">
+  <a class="brand" href="index.html" aria-label="Rubath Nurul Musthofa - Beranda">
+   <div class="brand-emblems">
+    <div class="brand-emblem"><img src="assets/logomts.webp" alt="Logo Rubath Nurul Musthofa" class="brand-img-custom"></div>
+    <div class="brand-emblem"><img src="assets/logoma.webp" alt="Logo Kedua Rubath Nurul Musthofa" class="brand-img-custom"></div>
+   </div>
+   <span class="brand-name">PONDOK PESANTREN<br>RUBATH NURUL MUSTHOFA</span>
+  </a>
+  <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  <nav class="navbar" aria-label="Navigasi utama">
+   <a href="index.html">Beranda</a>
+   <a href="about.html">Tentang Kami</a>
+   <a href="gallery.html">Gallery</a>
+   <a href="location.html" class="active">Location</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<div class="page-banner">LOCATION &amp; CONTACT</div>
+<section class="section">
+ <div class="container contact-layout">
+  <div class="reveal">
+   <div class="kicker">Temukan Kami</div>
+   <h2 style="font-size:clamp(32px,4vw,48px);line-height:1.12;margin-bottom:22px;color:var(--navy)">Pondok Pesantren<br>Rubath Nurul Musthofa</h2>
+   <p style="color:var(--muted);margin-bottom:22px">Kunjungi atau hubungi kami untuk mendapatkan informasi mengenai pendidikan jenjang MTs dan MA serta kegiatan pesantren.</p>
+   <div class="contact-details" id="kontak">
+    <h3>Informasi Kontak</h3>
+    <div class="contact-item"><small>Alamat</small><span>Jl. Raya Jatimulya Rt. 002 Rw. 001, Jatimulya, Cilodong, Kota Depok, Jawa Barat 16413</span></div>
+    <div class="contact-item"><small>WhatsApp Panitia</small><a href="https://wa.me/6281212331506" target="_blank" rel="noopener">0812-1233-1506</a></div>
+    <div class="contact-item"><small>Email</small><a href="mailto:marubathnurulmusthofa@gmail.com">marubathnurulmusthofa@gmail.com</a></div>
+   </div>
+  </div>
+  <div class="reveal">
+   <iframe class="map-frame" title="Peta lokasi Pondok Pesantren Rubath Nurul Musthofa" loading="lazy" src="https://www.google.com/maps?q=Rubath%20Nurul%20Musthofa%20Cilodong%20Depok&output=embed"></iframe>
+   <p class="note">Peta menampilkan hasil pencarian lokasi. Pastikan titik lokasi tepat sebelum website dipublikasikan.</p>
+  </div>
+ </div>
+</section>
+<section class="cta"><div class="container reveal"><h2>Butuh Informasi Pendaftaran?</h2><p>Silakan hubungi panitia untuk memperoleh informasi resmi dan terbaru.</p><a class="btn btn-gold" href="https://wa.me/6281212331506" target="_blank" rel="noopener">Hubungi via WhatsApp</a></div></section>
+</main>
+
+<footer class="footer">
+ <div class="container footer-grid">
+  <div><h4>Rubath Nurul Musthofa Islamic Boarding School</h4><p>Lembaga pendidikan pesantren yang memadukan pendidikan formal dan pembinaan diniyah untuk membentuk generasi berilmu dan berakhlak.</p></div>
+  <div><h4>Halaman</h4><a href="index.html">Beranda</a><a href="about.html">Tentang Kami</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a></div>
+  <div><h4>Jenjang Pendidikan</h4><a href="index.html#mts">MTs</a><a href="index.html#ma">MA</a><a href="index.html#program">Program Pesantren</a></div>
+  <div><h4>Informasi</h4><a href="location.html">Alamat &amp; Kontak</a><a href="index.html#pendaftaran">Pendaftaran Santri</a></div>
+ </div>
+ <div class="footer-bottom">© 2026 Pondok Pesantren Rubath Nurul Musthofa. Seluruh hak cipta dilindungi.</div>
+</footer>
+
+<script>
+const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('.navbar');
+if(toggle&&nav){
+ toggle.addEventListener('click',()=>{
+  const open=nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.setAttribute('aria-label',open?'Tutup menu':'Buka menu');
+  toggle.textContent=open?'✕':'☰';
+ });
+ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');
+  toggle.textContent='☰';
+ }));
+}
+
+let lastScrollTop=0;
+const header=document.querySelector('.site-header');
+window.addEventListener('scroll',()=>{
+ const scrollTop=window.pageYOffset||document.documentElement.scrollTop;
+ if(scrollTop>lastScrollTop&&scrollTop>120){header.style.transform='translateY(-100%)'}
+ else{header.style.transform='translateY(0)'}
+ lastScrollTop=scrollTop<=0?0:scrollTop;
+},{passive:true});
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
